@@ -1,0 +1,1 @@
+Facilitate tracking student progress in a CS lab course.
