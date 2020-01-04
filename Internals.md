@@ -1,1 +1,1 @@
-* [Student Model]()
+* [Student Model](https://github.com/DouglasUrner/ClassStatus/wiki/Student-Model)
