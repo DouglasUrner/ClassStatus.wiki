@@ -2,6 +2,6 @@
   <summary>Internals</summary>
 
    [Student Model](Student-Model)<br>
-   [Canvas Interface](_Canvas-Interface)<br>
+   [Canvas Interface](Canvas-Interface)<br>
 
 </details>
